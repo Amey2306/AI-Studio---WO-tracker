@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Work Order Tracker",
+  "description": "An intelligent work order and budget tracker, powered by Gemini. Analyze project finances, get forecasts, and make edits through a conversational AI chat interface.",
+  "requestFramePermissions": []
+}
